@@ -184,6 +184,24 @@ exclude:
   - README
   - tmp
   - vendor
+  - _talks
+  - _teaching
+  - _portfolio
+  - _posts
+  - _drafts
+  - _pages/talkmap.html
+  - _pages/teaching.html
+  - _pages/portfolio.html
+  - _pages/year-archive.html
+  - _pages/markdown.md
+  - _pages/archive-layout-with-content.md
+  - _pages/non-menu-page.md
+  - _pages/terms.md
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - markdown_generator
 keep_files:
   - .git
   - .svn
